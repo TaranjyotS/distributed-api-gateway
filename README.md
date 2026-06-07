@@ -43,8 +43,6 @@
 
 The project includes a real FastAPI gateway, PostgreSQL-backed service and route registry, Redis-backed rate limiting and caching, API-key and JWT authentication, retry handling, circuit breaker protection, audit logs, Prometheus metrics, Grafana dashboards, Docker Compose, Kubernetes manifests, GitHub Actions, Jenkins, and a bundled mock downstream microservice for end-to-end validation.
 
-This is designed to look and behave like a senior-engineer project suitable for backend, platform, cloud, DevOps, distributed systems, and solutions architecture interviews.
-
 ---
 
 ## ✨ Features
