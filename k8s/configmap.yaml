@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: gateway-config
+  namespace: distributed-api-gateway
+data:
+  APP_NAME: distributed-api-gateway
+  ENVIRONMENT: production
+  JWT_ALGORITHM: HS256
+  DEFAULT_TIMEOUT_SECONDS: "3"
+  RATE_LIMIT_DEFAULT_PER_MINUTE: "60"
+  CACHE_DEFAULT_TTL_SECONDS: "30"

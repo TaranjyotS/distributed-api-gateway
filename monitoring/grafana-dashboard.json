@@ -1,0 +1,42 @@
+{
+  "title": "Distributed API Gateway Overview",
+  "schemaVersion": 39,
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "Gateway Requests",
+      "targets": [
+        {
+          "expr": "sum(rate(gateway_requests_total[1m]))"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Latency p95",
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, sum(rate(gateway_request_latency_seconds_bucket[5m])) by (le))"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "Rate Limit Blocks",
+      "targets": [
+        {
+          "expr": "sum(gateway_rate_limit_blocks_total)"
+        }
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "Downstream Errors",
+      "targets": [
+        {
+          "expr": "sum(gateway_downstream_errors_total)"
+        }
+      ]
+    }
+  ]
+}
